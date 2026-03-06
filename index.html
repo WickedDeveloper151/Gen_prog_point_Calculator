@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yugioh Point Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Yugioh Point Checker</h1>
+        <div class="upload-section">
+            <div class="upload-area">
+                <label for="ydk-upload">Upload .ydk file</label>
+                <input type="file" id="ydk-upload" accept=".ydk">
+            </div>
+            <div class="upload-area">
+                <label for="csv-upload">Upload .csv file</label>
+                <input type="file" id="csv-upload" accept=".csv">
+            </div>
+        </div>
+        <div id="total-points" class="total-points"></div>
+        <div id="deck-list" class="deck-list"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
